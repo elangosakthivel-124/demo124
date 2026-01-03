@@ -1,0 +1,4 @@
+hi ,
+
+i created this project to understand how sql database work.
+thank 
